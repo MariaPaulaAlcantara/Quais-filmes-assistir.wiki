@@ -1,3 +1,3 @@
-Welcome to the Quais-filmes-assistir wiki!
+Bem Vindo ao Quais-filmes-assistir wiki!
 
-Testando a primeira página
+Na documentação do projeto vai ser explicado algumas partes de código, porque eles foram usados e qual a finalidade deles.
